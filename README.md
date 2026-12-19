@@ -53,3 +53,7 @@ dist/DevClean.app/Contents/MacOS/DevClean --smoke
 ```
 
 Tests use isolated temporary directories and a mock Trash. Smoke mode opens the UI for two seconds without scanning. Packaging uses ad hoc signing by default. Set SIGN_IDENTITY to a local signing identity for certificate signing. Outputs are under dist/.
+
+## License
+
+DevClean is licensed under the [MIT License](LICENSE).
