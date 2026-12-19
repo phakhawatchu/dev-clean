@@ -31,4 +31,5 @@ mv "$app" dist/
 cd dist
 zip="DevClean-$version-arm64.zip"
 ditto -c -k --keepParent DevClean.app "$zip"
+zip -j "$zip" ../LICENSE
 shasum -a 256 "$zip" > "$zip.sha256"
